@@ -1,0 +1,62 @@
+{
+  "skills": [
+    {
+      "name": "ReactJS",
+      "percent": 60,
+      "experience": "Mulai memahami komponen, props, state, dan membuat beberapa project sederhana untuk tugas kuliah."
+    },
+    {
+      "name": "Django REST Framework",
+      "percent": 60,
+      "experience": "Mampu membuat API dasar seperti CRUD dan autentikasi sederhana untuk praktikum dan latihan pribadi."
+    },
+    {
+      "name": "MySQL",
+      "percent": 85,
+      "experience": "Terbiasa membuat CRUD, relasi tabel, dan query untuk tugas kuliah serta praktikum basis data."
+    },
+    {
+      "name": "PHP",
+      "percent": 85,
+      "experience": "Terbiasa membuat backend sederhana, form handling, dan autentikasi dasar dalam tugas pemrograman web."
+    },
+    {
+      "name": "Tailwind CSS",
+      "percent": 70,
+      "experience": "Mampu merancang UI responsif dan rapi menggunakan utility class untuk berbagai mini project."
+    }
+  ],
+
+  "experience": [
+    {
+      "title": "Proyek Pemrograman Web — ReactJS (2025)",
+      "company": "Universitas Muhammadiyah Surakarta",
+      "period": "2025",
+      "desc": "Mengerjakan tugas kuliah berbasis ReactJS dengan konsep komponen, routing dasar, dan integrasi API sederhana."
+    },
+    {
+      "title": "Praktikum Basis Data — MySQL & PHP (2024–2025)",
+      "company": "Universitas Muhammadiyah Surakarta",
+      "period": "2024–2025",
+      "desc": "Mengerjakan project CRUD, membuat relasi tabel, dan login sederhana untuk modul praktikum basis data."
+    },
+    {
+      "title": "Pemrograman Berorientasi Objek — Java (2024)",
+      "company": "Universitas Muhammadiyah Surakarta",
+      "period": "2024",
+      "desc": "Membuat program OOP sederhana dengan penerapan inheritance, polymorphism, dan encapsulation."
+    },
+    {
+      "title": "Mobile Programming — Flutter / Android (2024)",
+      "company": "Universitas Muhammadiyah Surakarta",
+      "period": "2024",
+      "desc": "Membangun aplikasi mobile sederhana untuk memenuhi tugas mata kuliah Mobile Programming."
+    },
+    {
+      "title": "Algoritma & Struktur Data — C++ (2023–2024)",
+      "company": "Universitas Muhammadiyah Surakarta",
+      "period": "2023–2024",
+      "desc": "Mengerjakan latihan struktur data seperti array, linked list, stack, queue, sorting, dan searching."
+    }
+  ]
+}

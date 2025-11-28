@@ -1,0 +1,61 @@
+/* ==== WRAPPER UTAMA EXPERIENCE ==== */
+.experience-wrapper {
+  margin-top: 25px; /* <--- Tambahan jarak dari atas */
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ==== TITLE (Kotak Kuning) ==== */
+.experience-title {
+  display: inline-block;
+  background: #ffd439;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* ==== CARD EXPERIENCE ==== */
+.experience-card {
+  background: white;
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border-left: 6px solid #ffd439;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ICON */
+.experience-icon {
+  font-size: 22px;
+  margin-right: 10px;
+  color: #ffb100;
+}
+
+/* TITLE TEKS */
+.experience-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+}
+
+/* DESC */
+.experience-card-desc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #333;
+}
